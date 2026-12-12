@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=SereinWeather
+GenericName=Weather
+GenericName[zh_CN]=天气
+Comment=SereinWeather：为 niri 设计的玻璃拟态天气窗口
+Comment[en]=SereinWeather: a glassy weather window for niri
+Exec=sereinweather
+Icon=weather-few-clouds
+Terminal=false
+Categories=Utility;
+Keywords=forecast;weather panel;预报;
+StartupWMClass=dev.auroralhesperus.SereinWeather
