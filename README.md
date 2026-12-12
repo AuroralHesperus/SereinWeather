@@ -3,7 +3,6 @@
 一个为 [niri](https://github.com/YaLTeR/niri) 打造的玻璃拟态天气窗口。界面参考手机天气 App 的排版：大幅当前温度、每日预报曲线、逐小时预报，并针对 niri 的平铺列与浮动窗口重新排布，提供深色 / 浅色两套配色。
 
 ## 特性
-
 - **为 niri 而生**：默认作为普通平铺窗口卡进 niri 布局，固定列宽 432，可和其他窗口并排；在卡片菜单里或按 `Mod+T` 可切换为浮动窗口。无 CSD、透明圆角与阴影交给 niri 合成。
 - **一键唤起 / 隐藏**：`Mod+Shift+W`。再次触发会隐藏面板；在面板隐藏时触发会重新显示并刷新过期数据。
 - **平铺 / 浮动可切换**：卡片右上角 `⋯` 菜单里有「浮动 / 平铺切换」，也可以直接用 niri 的 `Mod+T`。
@@ -171,6 +170,13 @@ rm -f ~/.local/bin/sereinweather ~/.local/bin/serein \
 - **减少合成器开销**：窗口几乎不透明，niri 规则里对该窗口关闭了 `blur`，避免合成器持续模糊背景。
 
 在本机上空闲时进程 CPU 接近 0%，雨雪动画约 0.2% 单核占用（实测），由天空缓存 + 粒子层完成。
+
+## 致谢
+
+本程序的设计来源为：
+
+- [StatIndet的quickshell](https://github.com/StatIndet/quickshell/tree/main)
+- [微风天气](https://github.com/breezy-weather/breezy-weather)
 
 ## 数据来源
 
